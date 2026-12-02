@@ -314,7 +314,7 @@ export function drawGarden(ctx, garden, hoverBed) {
     // Crop or empty-bed hint.
     if (bed.crop) {
       const crop = cropById(bed.crop);
-      drawCrop(ctx, crop, bedStage(bed), r.x + r.w / 2, r.y + 108, 1.15);
+      drawCrop(ctx, crop, bedStage(bed), r.x + r.w / 2, r.y + 108, 1.35);
       text(ctx, crop.name, r.x + r.w / 2, r.y + 18, 13, '#4a3520', 'center', '700');
       // Growth bar.
       const frac = Math.min(1, bed.growth / crop.days);
